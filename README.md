@@ -21,7 +21,7 @@ A Python backend application built around asynchronous workflows, Pydantic model
 
 ### 📐 Background
 
-I hold a Ph.D. in Mathematics from Virginia Tech and have experience spanning software development, mathematics education, and technical product development. I currently develop software for Palm Coast Publishing while teaching mathematics at Florida State College at Jacksonville.
+I hold a Ph.D. in Mathematics from Virginia Tech and have experience spanning software development, mathematics education, and technical product development. I currently develop software for Palm Coast Systems while teaching mathematics at Florida State College at Jacksonville.
 
 My work combines mathematical problem-solving with practical software engineering, with a particular focus on Python backend development and AI-enabled applications.
 
