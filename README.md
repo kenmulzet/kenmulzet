@@ -1,31 +1,30 @@
-## 👋 Hi there — I'm Ken
+## 👋 Hi, I'm Ken
 
-I'm a backend-focused full-stack developer with a systems-level mindset and a passion for building resilient, scalable tools.
+I'm a **Python backend engineer** focused on building reliable APIs, asynchronous workflows, and data-driven applications.
 
-### 🚀 Startup Roots & Technical Focus
-My journey began during the dot-com boom at Art Technology Group (ATG), where I worked directly with founders Jeet Singh and Joe Chung. I absorbed the intensity of startup culture, the thrill of shipping fast, and the hard lessons of equity timing—my $44 strike options once hit $120, only to expire worthless after a forced one-year wait. That experience shaped my bias toward ownership, clarity, and long-term thinking.
+### 🛠️ Technical Focus
 
-Today, I lead backend development at Palm Coast Publishing, where I:
-- Design RESTful APIs with FastAPI  
-- Build Python automation pipelines  
-- Optimize SQL schemas for performance and scalability  
+* **Python** — FastAPI, Pydantic, async programming, automation
+* **Backend** — REST APIs, service architecture, validation, error handling
+* **Data** — SQL, relational data modeling, JSON-based workflows
+* **GenAI** — LLM integration, structured generation, prompt and response pipelines
+* **Frontend** — React, JavaScript, HTML/CSS
+* **Engineering** — Git, testing, debugging, modular application design
 
-I also teach mathematics at FSCJ, blending educator empathy with technical precision to create tools that are not just powerful—but usable.
+### 💻 Current Projects
 
-### 🎼 Music, Marching & Mastery
-Before tech, I performed as a concert pianist, including solo performances of *Rhapsody in Blue* and *Concerto in F* with the Charlotte Philharmonic and New River Valley Symphony. I toured Europe as organist with the Blacksburg Master Chorale and played jazz in Athens, Greece with a local quartet.
+**Math Mine**
+A GenAI-powered mathematics worksheet generator combining algorithmically generated problems with LLM-generated content. Built with Python, FastAPI, React, SQL, and the OpenAI API.
 
-I also marched with the Garfield Cadets from 1984 to 1986, contributing to **two DCI World Championship titles** during one of the most transformative eras in drum corps history. That experience instilled a deep respect for precision, creative risk-taking, and the power of collective execution.
+**Marketplace Platform**
+A Python backend application built around asynchronous workflows, Pydantic models, API-driven architecture, and structured data processing.
 
-### 🧠 What I Bring to Every Project
-Whether it's orchestrating data workflows, debugging complex systems, or mentoring across disciplines, I bring:
-- Quiet resilience  
-- Modular thinking  
-- A collaborative spirit  
+### 📐 Background
 
-Remote-ready, contract-friendly, and always up for a good Hawaiian coffee or trivia challenge.
+I hold a Ph.D. in Mathematics from Virginia Tech and have experience spanning software development, mathematics education, and technical product development. I currently develop software for Palm Coast Publishing while teaching mathematics at Florida State College at Jacksonville.
 
----
+My work combines mathematical problem-solving with practical software engineering, with a particular focus on Python backend development and AI-enabled applications.
 
-📫 **Let’s connect**  
-[LinkedIn](https://linkedin.com/in/yourprofile) • [Portfolio](https://yourwebsite.com) • [Resume](https://yourresume.com)
+### 📫 Connect
+
+[LinkedIn](https://www.linkedin.com/in/ken-mulzet-19b4866/)
